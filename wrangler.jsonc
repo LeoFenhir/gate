@@ -1,9 +1,0 @@
-{
-  "name": "gate-app",
-  "main": "./public/_worker.js",
-  "compatibility_date": "2026-12-16",
-  "assets": { "directory": "./public", "binding": "ASSETS" },
-  "d1_databases": [
-    { "binding": "DB", "database_name": "gate-db", "database_id": "a29741f8-94b8-49da-97b7-58c68f512465" }
-  ]
-}
